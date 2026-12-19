@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="{{robots}}">
+  <link rel="canonical" href="{{canonical}}">
+
+  <!-- Local SEO: based in West Chester, OH; serving Southwest Ohio within ~40 minutes -->
+  <meta name="geo.region" content="US-OH">
+  <meta name="geo.placename" content="West Chester, Ohio">
+  <meta name="geo.position" content="39.332;-84.4083">
+  <meta name="ICBM" content="39.332, -84.4083">
+  <meta name="keywords" content="Christmas light installation, holiday lighting, West Chester OH, Mason OH, Lebanon OH, Monroe OH, Middletown OH, Fairfield OH, Trenton OH, Franklin OH, Springboro OH, Cincinnati Christmas lights, C9 bulbs, roofline lighting">
+
+  <!-- Social sharing -->
+  <meta property="og:site_name" content="EverGreen Holiday Lighting">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:alt" content="Home lit with professional Christmas lights by EverGreen Holiday Lighting">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <meta name="theme-color" content="#0d1a0b">
+
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/favicon-512.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+{{schema}}
+  </script>
+</head>
+<body class="page-{{slug}}">
+  <a class="skip-link" href="#main">Skip to Content</a>
+{{> header}}
+  <main id="main">
+{{content}}
+  </main>
+{{> footer}}
+{{> mobile-bar}}
+{{> lightbox}}
+</body>
+</html>

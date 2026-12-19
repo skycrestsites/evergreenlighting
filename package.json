@@ -1,0 +1,9 @@
+{
+  "name": "evergreen-holiday-lighting",
+  "private": true,
+  "description": "Static site for EverGreen Holiday Lighting (evergreen-holiday-lighting.com)",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx --yes serve -l 8080 dist"
+  }
+}
